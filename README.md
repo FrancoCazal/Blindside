@@ -11,7 +11,7 @@ reorder quantity.
 > Stockouts hit you on the blind side: sales drop to zero and your ERP never records that there
 > was demand. **Blindside recovers that demand before forecasting.**
 
-Capstone project · Applied Machine Learning & Deep Learning Diploma · FIUNA 2026.
+Capstone project · Diploma in Applied Machine Learning & Deep Learning · FIUNA 2026.
 
 *Read this in [Spanish / Español](README.es.md).* The supporting documents under `docs/` are in
 Spanish.
